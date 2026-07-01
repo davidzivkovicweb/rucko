@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meni — RUČKO</title>
+<meta name="description" content="Kompletan meni restorana Ručko — pice, sendviči, doručak i palačinke. Sve sveže svakog dana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <img src="Slike/482570062_1713985772881841_4196429449545793563_n.jpg" alt="Ručko logo" class="logo-img">
+      <span class="logo-name">Ruč<em>ko</em></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="menu.html">Meni</a>
+      <a href="index.html#about">O nama</a>
+      <a href="index.html#reviews">Recenzije</a>
+      <a href="index.html#contacts">Kontakt</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+381637152659" class="btn btn-primary btn-header">063 7152659</a>
+      <button class="burger" id="burgerBtn" aria-label="Meni" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- PAGE TITLE -->
+<section class="page-title-sec">
+  <div class="container">
+    <a href="index.html" class="back-link">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Nazad na početnu
+    </a>
+    <h1 class="section-title page-title-h1">Naš <span class="accent">kompletan meni</span></h1>
+    <p class="page-title-desc">Sve što pravimo — pice, sendviči, doručak i palačinke. Sveže svakog dana.</p>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="container">
+
+    <!-- TABS -->
+    <div class="menu-tabs-wrap">
+      <div class="menu-tabs" id="menuTabs" role="tablist">
+        <button class="tab active" data-cat="pice" role="tab" aria-selected="true">Pice</button>
+        <button class="tab" data-cat="sendvici" role="tab" aria-selected="false">Sendviči</button>
+        <button class="tab" data-cat="dorucak" role="tab" aria-selected="false">Doručak</button>
+        <button class="tab" data-cat="palacinke" role="tab" aria-selected="false">Palačinke</button>
+      </div>
+    </div>
+
+    <!-- ==================== PICE ==================== -->
+    <div class="menu-section" data-section="pice" role="tabpanel">
+
+      <div class="menu-section-intro">
+        <div class="section-divider">Pice</div>
+        <p class="menu-section-desc">Sve pice su dostupne u tri veličine. Svaka pica se pravi svežom i peče po porudžbini, na domaćem testu sa pravim sastojcima.</p>
+      </div>
+
+      <div class="pizza-list">
+        <div class="pizza-list-head">
+          <span></span>
+          <span></span>
+          <span class="plh-size">26 cm</span>
+          <span class="plh-size">32 cm</span>
+          <span class="plh-size">42 cm</span>
+        </div>
+
+        <div class="pizza-list-item">
+          <span class="pli-num">01</span>
+          <div class="pli-body">
+            <span class="pli-name">Kapričoza</span>
+            <span class="pli-desc">Pelat, kačkavalj, šampinjoni, šunka, masline i origano</span>
+          </div>
+          <span class="pli-amt">480</span>
+          <span class="pli-amt">850</span>
+          <span class="pli-amt">1100</span>
+        </div>
+
+        <div class="pizza-list-item">
+          <span class="pli-num">02</span>
+          <div class="pli-body">
+            <span class="pli-name">Vezuvio</span>
+            <span class="pli-desc">Pelat, kačkavalj, šunka, masline i origano</span>
+          </div>
+          <span class="pli-amt">460</span>
+          <span class="pli-amt">790</span>
+          <span class="pli-amt">1050</span>
+        </div>
+
+        <div class="pizza-list-item">
+          <span class="pli-num">03</span>
+          <div class="pli-body">
+            <span class="pli-name">Margarita</span>
+            <span class="pli-desc">Pelat, kačkavalj, masline i origano</span>
+          </div>
+          <span class="pli-amt">440</span>
+          <span class="pli-amt">780</span>
+          <span class="pli-amt">920</span>
+        </div>
+
+        <div class="pizza-list-item">
+          <span class="pli-num">04</span>
+          <div class="pli-body">
+            <span class="pli-name">Ručko pica 4u1</span>
+            <span class="pli-desc">4 različita ukusa: margarita, napolitana, kapričoza, srpska</span>
+          </div>
+          <span class="pli-amt">560</span>
+          <span class="pli-amt">890</span>
+          <span class="pli-amt">1290</span>
+        </div>
+
+        <div class="pizza-list-item">
+          <span class="pli-num">05</span>
+          <div class="pli-body">
+            <span class="pli-name">Vegeterijana</span>
+            <span class="pli-desc">Pelat, kačkavalj, šampinjoni, kukuruz, masline i origano</span>
+          </div>
+          <span class="pli-amt">470</span>
+          <span class="pli-amt">830</span>
+          <span class="pli-amt">1190</span>
+        </div>
+
+        <div class="pizza-list-item">
+          <span class="pli-num">06</span>
+          <div class="pli-body">
+            <span class="pli-name">Napolitana</span>
+            <span class="pli-desc">Pelat, kačkavalj, kulen, feferone, masline i origano</span>
+          </div>
+          <span class="pli-amt">520</span>
+          <span class="pli-amt">850</span>
+          <span class="pli-amt">1250</span>
+        </div>
+
+        <div class="pizza-list-item">
+          <span class="pli-num">07</span>
+          <div class="pli-body">
+            <span class="pli-name">Srpska</span>
+            <span class="pli-desc">Pelat, kačkavalj, kulen, slanina, jaje, feferone, masline i origano</span>
+          </div>
+          <span class="pli-amt">670</span>
+          <span class="pli-amt">1060</span>
+          <span class="pli-amt">1580</span>
+        </div>
+
+        <div class="pizza-list-item">
+          <span class="pli-num">08</span>
+          <div class="pli-body">
+            <span class="pli-name">Italijanska piroška</span>
+            <span class="pli-desc">Pelat, kačkavalj, šunka, pečurke, pavlaka, masline i origano</span>
+          </div>
+          <span class="pli-amt pli-amt--custom" style="grid-column:span 3;text-align:right;">po dogovoru</span>
+        </div>
+
+      </div>
+    </div><!-- /pice -->
+
+    <!-- ==================== SENDVIČI ==================== -->
+    <div class="menu-section" data-section="sendvici" role="tabpanel" style="display:none">
+
+      <div class="menu-section-intro">
+        <div class="section-divider">Sendviči</div>
+        <p class="menu-section-desc">Svi sendviči se prave sveži, na toplom tostu ili hlebu, sa domaćim namazom i svežim dodacima. Punjena i izdašna porcija.</p>
+      </div>
+
+      <div class="flat-list">
+        <div class="flat-item">
+          <span class="fl-num">01</span>
+          <div class="fl-body">
+            <span class="fl-name">Ručko</span>
+            <span class="fl-desc">Kajgana, pršuta, pavlaka, kačkavalj</span>
+          </div>
+          <span class="fl-price">370 din.</span>
+        </div>
+        <div class="flat-item">
+          <span class="fl-num">02</span>
+          <div class="fl-body">
+            <span class="fl-name">Šunka</span>
+            <span class="fl-desc">Šunka, pavlaka, kačkavalj, salata</span>
+          </div>
+          <span class="fl-price">290 din.</span>
+        </div>
+        <div class="flat-item">
+          <span class="fl-num">03</span>
+          <div class="fl-body">
+            <span class="fl-name">Indeks</span>
+            <span class="fl-desc">Šunka, pavlaka, kačkavalj, pečurke, paradajz</span>
+          </div>
+          <span class="fl-price">450 din.</span>
+        </div>
+        <div class="flat-item">
+          <span class="fl-num">04</span>
+          <div class="fl-body">
+            <span class="fl-name">Kulen</span>
+            <span class="fl-desc">Kulen, kačkavalj, pavlaka, salata</span>
+          </div>
+          <span class="fl-price">320 din.</span>
+        </div>
+        <div class="flat-item">
+          <span class="fl-num">05</span>
+          <div class="fl-body">
+            <span class="fl-name">Pršuta</span>
+            <span class="fl-desc">Pršuta, kačkavalj, pavlaka, salata</span>
+          </div>
+          <span class="fl-price">350 din.</span>
+        </div>
+        <div class="flat-item">
+          <span class="fl-num">06</span>
+          <div class="fl-body">
+            <span class="fl-name">Vrat</span>
+            <span class="fl-desc">Suvi vrat, kačkavalj, pavlaka, salata</span>
+          </div>
+          <span class="fl-price">320 din.</span>
+        </div>
+        <div class="flat-item">
+          <span class="fl-num">07</span>
+          <div class="fl-body">
+            <span class="fl-name">Strmički</span>
+            <span class="fl-desc">Pršuta, kajmak, zapečeno jaje, salata</span>
+          </div>
+          <span class="fl-price">380 din.</span>
+        </div>
+        <div class="flat-item">
+          <span class="fl-num">08</span>
+          <div class="fl-body">
+            <span class="fl-name">ALL</span>
+            <span class="fl-desc">Kulen, vrat, pršuta, kajmak, kačkavalj, pavlaka, salata</span>
+          </div>
+          <span class="fl-price">510 din.</span>
+        </div>
+      </div>
+    </div><!-- /sendvici -->
+
+    <!-- ==================== DORUČAK ==================== -->
+    <div class="menu-section" data-section="dorucak" role="tabpanel" style="display:none">
+
+      <div class="menu-section-intro">
+        <div class="section-divider">Doručak</div>
+        <p class="menu-section-desc">Sveže pripremljeni doručak svakog radnog jutra. Jaja po želji — mešana, na oko ili kuvana. Uz svaki doručak po dogovoru hleb ili lepinja.</p>
+      </div>
+
+      <div class="flat-list">
+        <div class="flat-item">
+          <span class="fl-num">01</span>
+          <div class="fl-body">
+            <span class="fl-name">Kobaja i jaja</span>
+            <span class="fl-desc">Kobasica, 2 jaja (po želji), hleb</span>
+          </div>
+          <span class="fl-price">360 din.</span>
+        </div>
+        <div class="flat-item">
+          <span class="fl-num">02</span>
+          <div class="fl-body">
+            <span class="fl-name">Svega po malo</span>
+            <span class="fl-desc">Šunka, suvi vrat, viršle / kobasica, 2 jaja (po želji)</span>
+          </div>
+          <span class="fl-price">500 din.</span>
+        </div>
+        <div class="flat-item">
+          <span class="fl-num">03</span>
+          <div class="fl-body">
+            <span class="fl-name">Punjene prženice</span>
+            <span class="fl-desc">Šunka, kačkavalj, pavlaka</span>
+          </div>
+          <span class="fl-price">360 din.</span>
+        </div>
+        <div class="flat-item">
+          <span class="fl-num">04</span>
+          <div class="fl-body">
+            <span class="fl-name">Pita dana (250–300 g)</span>
+            <span class="fl-desc">Sir, krompir, pečurke ili pica pita</span>
+          </div>
+          <span class="fl-price">230 din.</span>
+        </div>
+      </div>
+    </div><!-- /dorucak -->
+
+    <!-- ==================== PALAČINKE ==================== -->
+    <div class="menu-section" data-section="palacinke" role="tabpanel" style="display:none">
+
+      <div class="menu-section-intro">
+        <div class="section-divider">Palačinke</div>
+        <div class="pancake-base-row">
+          <span class="pbase-price">190 din.</span>
+          <span class="pbase-label">osnovna palačinka</span>
+        </div>
+        <p class="menu-section-desc">Tanke ili deblje — izaberite slatki ili slani fil. Možete kombinovati više dodataka.</p>
+      </div>
+
+      <div class="topping-cols">
+
+        <div class="topping-section">
+          <div class="topping-section-title">Slatki dodaci</div>
+          <div class="topping-row"><span class="tr-name">Plazma</span><span class="tr-price">+ 40 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Kikirikijeva</span><span class="tr-price">+ 50 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Lešnik</span><span class="tr-price">+ 50 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Oreh</span><span class="tr-price">+ 50 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Badem</span><span class="tr-price">+ 50 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Banana</span><span class="tr-price">+ 50 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Višnja</span><span class="tr-price">+ 50 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Malina</span><span class="tr-price">+ 50 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Džem</span><span class="tr-price">+ 60 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Plazma u mleku</span><span class="tr-price">+ 60 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Eurokrem</span><span class="tr-price">+ 80 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Nutela</span><span class="tr-price">+ 90 din.</span></div>
+        </div>
+
+        <div class="topping-section">
+          <div class="topping-section-title">Slani dodaci</div>
+          <div class="topping-row"><span class="tr-name">Krastavčići</span><span class="tr-price">+ 20 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Pavlaka</span><span class="tr-price">+ 40 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Feferoni</span><span class="tr-price">+ 40 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Masline</span><span class="tr-price">+ 50 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Šećerac</span><span class="tr-price">+ 50 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Salata</span><span class="tr-price">+ 50 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Šunka</span><span class="tr-price">+ 60 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Kačkavalj</span><span class="tr-price">+ 70 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Slanina</span><span class="tr-price">+ 80 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Vrat</span><span class="tr-price">+ 90 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Kulen</span><span class="tr-price">+ 90 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Kajmak</span><span class="tr-price">+ 100 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Pršuta</span><span class="tr-price">+ 140 din.</span></div>
+          <div class="topping-row"><span class="tr-name">Kečap / majonez</span><span class="tr-price">po dod.</span></div>
+        </div>
+
+      </div>
+
+      <div class="pancake-combos">
+        <h4>Popularne kombinacije</h4>
+        <div class="combo-list">
+          <div class="combo-item">Nutela + Banana + Oreh</div>
+          <div class="combo-item">Kajmak + Šunka + Kačkavalj</div>
+          <div class="combo-item">Eurokrem + Plazma u mleku</div>
+          <div class="combo-item">Pršuta + Kajmak + Masline</div>
+        </div>
+      </div>
+
+    </div><!-- /palacinke -->
+
+  </div><!-- /container -->
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer" id="contacts">
+  <div class="container footer-grid">
+
+    <div class="footer-col footer-brand">
+      <div class="footer-logo">
+        <img src="Slike/482570062_1713985772881841_4196429449545793563_n.jpg" alt="Ručko" class="footer-logo-img">
+        <span class="footer-logo-name">Ruč<em>ko</em></span>
+      </div>
+      <p class="footer-tagline">Sveža kuvana domaća hrana<br>Banatska 60b, Beograd</p>
+      <ul class="footer-contacts">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5c0 8 7 15 15 15l2-4-6-2-2 2c-2-1-4-3-5-5l2-2-2-6-4 2z" stroke="currentColor" stroke-width="1.5"/></svg>
+          <a href="tel:+381637152659">063 7152659</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9" r="2.3" stroke="currentColor" stroke-width="1.5"/></svg>
+          Banatska 60b, Beograd
+        </li>
+      </ul>
+      <div class="footer-badges">
+        <span class="footer-badge">Za poneti</span>
+        <span class="footer-badge">Uvek sveže</span>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Radno vreme</h4>
+      <ul class="footer-hours">
+        <li><span>Pon – Pet</span><span>09:00–17:00</span></li>
+        <li><span>Subota</span><span>10:00–16:00</span></li>
+        <li><span>Nedelja</span><span>Zatvoreno</span></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Pratite nas</h4>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M14 9h3V6h-3c-2 0-3.5 1.5-3.5 3.5V11H8v3h2.5v6h3v-6H16l.5-3h-3V9.5c0-.3.2-.5.5-.5z" fill="currentColor"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="#" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M14 3v11.2a3.2 3.2 0 11-2.6-3.14V8.5A5.7 5.7 0 0016 14.2V10a6.8 6.8 0 004 1.4V8.9A4.2 4.2 0 0116.5 5H14z" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>© 2025 RUČKO. Sva prava zadržana.</p>
+      <div class="payments">
+        <span>Gotovina</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

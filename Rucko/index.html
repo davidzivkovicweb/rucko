@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RUČKO — Sveža kuvana domaća hrana · Banatska 60b, Beograd</title>
+<meta name="description" content="Ručko — svakog dana sveža kuvana domaća hrana. Pice, sendviči, doručak i palačinke. Banatska 60b, Beograd.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <img src="Slike/482570062_1713985772881841_4196429449545793563_n.jpg" alt="Ručko logo" class="logo-img">
+      <span class="logo-name">Ruč<em>ko</em></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#reviews">Recenzije</a>
+      <a href="#menu">Meni</a>
+      <a href="#about">O nama</a>
+      <a href="#contacts">Kontakt</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+381637152659" class="btn btn-primary btn-header">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" style="width:16px;height:16px;margin-right:6px;flex-shrink:0"><path d="M4 5c0 8 7 15 15 15l2-4-6-2-2 2c-2-1-4-3-5-5l2-2-2-6-4 2z" stroke="currentColor" stroke-width="2"/></svg>
+        063 7152659
+      </a>
+      <button class="burger" id="burgerBtn" aria-label="Meni" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <div class="hero-tag">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.3L12 17l-6.2 4.2 2.4-7.3L2 9.4h7.6z"/></svg>
+        Uvek sveže · Banatska 60b
+      </div>
+      <h1>
+        Svakog dana<br>
+        sveža <em>domaća</em><br>
+        kuvana hrana
+      </h1>
+      <p class="hero-desc">Pice, sendviči, doručak i palačinke — sve pripremljeno sveže svakog dana. Toplo, ukusno i kao kod kuće.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-primary btn-lg">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Pogledaj meni
+        </a>
+      </div>
+      <ul class="hero-features">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#F97316" stroke-width="1.6"/><path d="M12 7v5l3 3" stroke="#F97316" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Svaki dan<br>sveže kuvano</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="#F97316" stroke-width="1.6"/><circle cx="12" cy="9" r="2.3" stroke="#F97316" stroke-width="1.6"/></svg>
+          <span>Banatska 60b<br>Beograd</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="#F97316" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polyline points="9 22 9 12 15 12 15 22" stroke="#F97316" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Jedi na licu mesta<br>ili za poneti</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <h2 class="section-title">Šta kažu <span class="accent">naši</span> gosti</h2>
+    <p class="reviews-subtitle">★★★★★ 4.9 · 108 recenzija na Google-u</p>
+
+    <div class="reviews-slider">
+      <button class="slider-arrow slider-arrow--prev" id="reviewPrev" aria-label="Prethodne recenzije">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <div class="reviews-track" id="reviewsTrack">
+        <div class="review-card">
+          <div class="avatar">NZ</div>
+          <h4>Nevena Zagorac</h4>
+          <div class="stars">★★★★★</div>
+          <p>«Divno malo mesto za hranu, prave ukusne tortilje i odličnu pastu. Nadam se da ćete im dati šansu.»</p>
+        </div>
+        <div class="review-card">
+          <div class="avatar avatar--b">SB</div>
+          <h4>Srđan B.</h4>
+          <div class="stars">★★★★★</div>
+          <p>«Vlasnik je bio veoma prijatan, hrana ukusna, sve u svemu dobro i toplo mesto.»</p>
+        </div>
+        <div class="review-card">
+          <div class="avatar avatar--c">ST</div>
+          <h4>Snežana Tomić</h4>
+          <div class="stars">★★★★★</div>
+          <p>«Hrana je ukusna, usluga brza. Najukusnije amerikanke palačinke koje sam jela u poslednje vreme!»</p>
+        </div>
+        <div class="review-card">
+          <div class="avatar avatar--b">MP</div>
+          <h4>Marko Petrović</h4>
+          <div class="stars">★★★★★</div>
+          <p>«Izvrsna hrana. Mekana tortilja, dobro punjena, nije suva. Apsolutno preporučujem.»</p>
+        </div>
+        <div class="review-card">
+          <div class="avatar">AG</div>
+          <h4>Ana Gadžić</h4>
+          <div class="stars">★★★★★</div>
+          <p>«Vrhunski kvalitet hrane. Osoblje veoma prijatno i profesionalno. Sve preporuke.»</p>
+        </div>
+        <div class="review-card">
+          <div class="avatar avatar--b">F</div>
+          <h4>Filip</h4>
+          <div class="stars">★★★★★</div>
+          <p>«Hrana je apsolutno ukusna i sve je sveže. Lepo ćete se najesti, toplo preporučujem.»</p>
+        </div>
+        <div class="review-card">
+          <div class="avatar avatar--c">SA</div>
+          <h4>Stefan Antonijević</h4>
+          <div class="stars">★★★★★</div>
+          <p>«Sve hvale za sendviče i sve ostalo, osoblje je uvek ljubazno i nasmejano.»</p>
+        </div>
+        <div class="review-card">
+          <div class="avatar avatar--b">DM</div>
+          <h4>Dunja Mirković</h4>
+          <div class="stars">★★★★★</div>
+          <p>«Veoma prijatno osoblje! Ukusna hrana i pristupačna cena! Sve preporuke.»</p>
+        </div>
+        <div class="review-card">
+          <div class="avatar">SR</div>
+          <h4>Stefan Rodić</h4>
+          <div class="stars">★★★★★</div>
+          <p>«Hrana je ukusna, jeftina je i porcije su velike. Taman onako kako treba.»</p>
+        </div>
+        <div class="review-card">
+          <div class="avatar avatar--b">K</div>
+          <h4>Kosta</h4>
+          <div class="stars">★★★★★</div>
+          <p>«Bez ikakvih primedbi, apsolutno sve je vrhunsko. Vratiću se sigurno.»</p>
+        </div>
+        <div class="review-card">
+          <div class="avatar avatar--c">PC</div>
+          <h4>Petar Ć.</h4>
+          <div class="stars">★★★★★</div>
+          <p>«Ukusne palačinke! Toplo preporučujem svima koji žele dobru i svežu hranu.»</p>
+        </div>
+      </div>
+
+      <button class="slider-arrow slider-arrow--next" id="reviewNext" aria-label="Sledeće recenzije">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <div class="dots" id="reviewDots"></div>
+  </div>
+</section>
+
+<!-- CATEGORIES / MENU PREVIEW -->
+<section class="categories" id="menu">
+  <div class="container">
+    <h2 class="section-title">Naš <span class="accent">meni</span></h2>
+
+    <div class="menu-list">
+      <a href="menu.html?cat=pice" class="menu-list-item">
+        <span class="menu-list-num">01</span>
+        <span class="menu-list-name">Pice</span>
+        <span class="menu-list-desc">7 vrsta · 3 veličine</span>
+        <span class="menu-list-price">od 440 din.</span>
+        <svg class="menu-list-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="menu.html?cat=sendvici" class="menu-list-item">
+        <span class="menu-list-num">02</span>
+        <span class="menu-list-name">Sendviči</span>
+        <span class="menu-list-desc">8 vrsta</span>
+        <span class="menu-list-price">od 290 din.</span>
+        <svg class="menu-list-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="menu.html?cat=dorucak" class="menu-list-item">
+        <span class="menu-list-num">03</span>
+        <span class="menu-list-name">Doručak</span>
+        <span class="menu-list-desc">4 kombinacije</span>
+        <span class="menu-list-price">od 230 din.</span>
+        <svg class="menu-list-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="menu.html?cat=palacinke" class="menu-list-item">
+        <span class="menu-list-num">04</span>
+        <span class="menu-list-name">Palačinke</span>
+        <span class="menu-list-desc">slatke &amp; slane</span>
+        <span class="menu-list-price">od 190 din.</span>
+        <svg class="menu-list-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <div class="menu-cta">
+      <a href="menu.html" class="btn btn-primary btn-lg">Pogledaj kompletan meni</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container about-inner">
+    <div class="about-media">
+      <img src="Slike/623951361_18056369222378433_2509126396379160448_n.jpg" alt="Ručko restoran interior" loading="lazy">
+      <div class="about-badge">
+        <div class="about-badge-icon">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="about-badge-text">
+          <strong>100%</strong>
+          <span>Uvek sveže kuvano</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-copy">
+      <h2 class="section-title about-title">O <span class="accent">nama</span></h2>
+      <p>Ručko je mesto gde svaki dan počinje od početka — sveže, pažljivo i sa ljubavlju prema hrani. Pravimo kuvana domaća jela, pice, sendviče, doručak i palačinke koji imaju ukus kao da ih je sprema neko blizak.</p>
+      <p>Verujemo da dobra hrana ne mora biti komplikovana. Pravi sastojci, dobar recept i poštena porcija — to je sve što treba. Svratite na Banatsku 60b — uvek toplo, ukusno i sveže.</p>
+      <div class="about-stats">
+        <div class="about-stat">
+          <strong>4.9★</strong>
+          <span>Google ocena</span>
+        </div>
+        <div class="about-stat">
+          <strong>100%</strong>
+          <span>sveže svakog dana</span>
+        </div>
+        <div class="about-stat">
+          <strong>4</strong>
+          <span>kategorije jela</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+  <div class="container">
+    <h2 class="section-title">Pronađi <span class="accent">nas</span></h2>
+    <div class="location-inner">
+      <a class="map-box map-box--large location-map"
+         href="https://www.google.com/maps/search/?api=1&query=Banatska+60b+Beograd"
+         target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" class="map-pin" aria-hidden="true">
+          <path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" fill="#F97316"/>
+          <circle cx="12" cy="9" r="2.6" fill="white"/>
+        </svg>
+      </a>
+      <div class="location-info">
+        <h3>Ručko kuvana jela i picerija</h3>
+        <ul class="location-details">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.3" stroke="currentColor" stroke-width="1.8"/></svg>
+            <div>
+              <strong>Adresa</strong>
+              <span>Banatska 60b, Beograd</span>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5c0 8 7 15 15 15l2-4-6-2-2 2c-2-1-4-3-5-5l2-2-2-6-4 2z" stroke="currentColor" stroke-width="1.8"/></svg>
+            <div>
+              <strong>Telefon</strong>
+              <a href="tel:+381637152659">063 7152659</a>
+            </div>
+          </li>
+        </ul>
+        <div class="location-hours">
+          <h4>Radno vreme</h4>
+          <ul>
+            <li><span>Ponedeljak – Petak</span><span>09:00–17:00</span></li>
+            <li><span>Subota</span><span>10:00–16:00</span></li>
+            <li><span>Nedelja</span><span>Zatvoreno</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer" id="contacts">
+  <div class="container footer-grid">
+
+    <div class="footer-col footer-brand">
+      <div class="footer-logo">
+        <img src="Slike/482570062_1713985772881841_4196429449545793563_n.jpg" alt="Ručko" class="footer-logo-img">
+        <span class="footer-logo-name">Ruč<em>ko</em></span>
+      </div>
+      <p class="footer-tagline">Sveža kuvana domaća hrana<br>Banatska 60b, Beograd</p>
+      <ul class="footer-contacts">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5c0 8 7 15 15 15l2-4-6-2-2 2c-2-1-4-3-5-5l2-2-2-6-4 2z" stroke="currentColor" stroke-width="1.5"/></svg>
+          <a href="tel:+381637152659">063 7152659</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9" r="2.3" stroke="currentColor" stroke-width="1.5"/></svg>
+          Banatska 60b, Beograd
+        </li>
+      </ul>
+      <div class="footer-badges">
+        <span class="footer-badge">Za poneti</span>
+        <span class="footer-badge">Uvek sveže</span>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Radno vreme</h4>
+      <ul class="footer-hours">
+        <li><span>Pon – Pet</span><span>09:00–17:00</span></li>
+        <li><span>Subota</span><span>10:00–16:00</span></li>
+        <li><span>Nedelja</span><span>Zatvoreno</span></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Pratite nas</h4>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M14 9h3V6h-3c-2 0-3.5 1.5-3.5 3.5V11H8v3h2.5v6h3v-6H16l.5-3h-3V9.5c0-.3.2-.5.5-.5z" fill="currentColor"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="#" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M14 3v11.2a3.2 3.2 0 11-2.6-3.14V8.5A5.7 5.7 0 0016 14.2V10a6.8 6.8 0 004 1.4V8.9A4.2 4.2 0 0116.5 5H14z" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>© 2025 RUČKO. Sva prava zadržana.</p>
+      <div class="payments">
+        <span>Gotovina</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
